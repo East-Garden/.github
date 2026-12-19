@@ -1,4 +1,4 @@
-[![East Garden](./banner.svg)](https://east.garden/)
+[![East Garden](https://raw.githubusercontent.com/East-Garden/.github/main/profile/banner.png)](https://east.garden/)
 
 East Garden is an independent IT consultancy in Stockholm, Sweden. I’m [Adam Östgaard](https://github.com/AdamOstgaard), a solution architect and developer working on .NET applications, distributed systems and delivery pipelines.
 
